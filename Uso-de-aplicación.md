@@ -88,7 +88,7 @@ No podrás vender un producto del que no tienes existencias.
 
 Para agregar un nuevo producto a la venta actual simplemente haz doble clic sobre su nombre y se añadirá a la tabla situada a la derecha del panel.
 
-Desde esta tabla podrás modificar la unidades que quieres vender como el coste o valor del producto a tu antojo. Por defecto se calculará el valor según los datos del producto en el inventario.
+Desde esta tabla podrás modificar la unidades que quieres vender así como el coste o valor del producto a tu antojo. Por defecto se calculará el valor según los datos del producto en el inventario.
 
 Para eliminar un producto simplemente establece las unidades de venta en `0` y se eliminará automáticamente.
 
